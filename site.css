@@ -44,6 +44,9 @@ footer { padding: 16px 0 28px; color: #696960; font-size: 14px; letter-spacing: 
   .papers { animation: settle .75s cubic-bezier(.15,.83,.4,1.15) }
   @keyframes settle { from { transform: translateY(36px) } }
 }
+@media (min-width: 751px) {
+  .art svg { max-height: max(360px, calc(84svh - 128px)) }
+}
 @media (max-width: 750px) {
   body { width: 87% }
   header { padding: 26px 0 }
