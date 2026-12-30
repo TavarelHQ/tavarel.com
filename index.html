@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tavarel — Coming soon</title>
+  <meta name="description" content="Create proposals, collect signatures and keep your client agreements in one place. Tavarel is coming soon.">
+  <meta name="theme-color" content="#f8f7f3">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <div class="wordmark">Tavarel<span>.</span></div>
+    <div class="status">Coming soon</div>
+  </header>
+  <main>
+    <div class="copy">
+      <h1>From first draft<br>to signed<span>.</span></h1>
+      <p>Create proposals, collect signatures and keep every client agreement in one place.</p>
+      <a href="mailto:team@tavarel.com">Get in touch
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 16 16 4M4 4h12v12"/>
+        </svg>
+      </a>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 620 580" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="lining" x2=".28" y2="1">
+            <stop stop-color="#ff792f"/><stop offset=".46" stop-color="#ed4717"/><stop offset="1" stop-color="#a02103"/>
+          </linearGradient>
+          <linearGradient id="paper" x2="0.11" y2="1">
+            <stop stop-color="#fff"/><stop offset=".5" stop-color="#fffefa"/><stop offset="1" stop-color="#dcd6d0"/>
+          </linearGradient>
+          <linearGradient id="orange" x1=".05" y1="0" x2=".5" y2="1">
+            <stop stop-color="#ff9750"/><stop offset=".25" stop-color="#ff702f"/><stop offset=".78" stop-color="#ff5218"/><stop offset="1" stop-color="#f8450a"/>
+          </linearGradient>
+          <linearGradient id="edge" x2="0" y2="1">
+            <stop stop-color="#ffe4c5"/><stop offset=".26" stop-color="#ff955c"/><stop offset="1" stop-color="#c5390a"/>
+          </linearGradient>
+          <linearGradient id="shade" x2="0" y2="1">
+            <stop stop-color="#d64300" stop-opacity="0"/><stop offset="1" stop-color="#9d3704" stop-opacity=".24"/>
+          </linearGradient>
+          <filter id="shadow" x="-60%" y="-80%" width="230%" height="300%">
+            <feGaussianBlur stdDeviation="19"/>
+          </filter>
+          <filter id="lift" x="-40%" y="-40%" width="180%" height="200%">
+            <feDropShadow dx="-2" dy="6" stdDeviation="6" flood-color="#472105" flood-opacity=".21"/>
+          </filter>
+          <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+            <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/>
+            <feColorMatrix type="saturate" values="0"/>
+          </filter>
+          <path id="pocket" d="M78 262Q77 246 93 246H308Q321 246 329 238L353 214Q360 207 372 207H544Q559 207 557 224L538 455Q537 470 521 470H110Q96 470 95 455Z"/>
+        </defs>
+        <g transform="rotate(-8 310 293)">
+          <path d="M118 318H524L558 491H112Z" fill="#703008" opacity=".24" filter="url(#shadow)"/>
+          <path d="M112 434H510V480H112Z" fill="#c44204" opacity=".24" filter="url(#shadow)"/>
+          <path d="M96 454 85 143Q85 129 100 129H228Q241 129 249 138L270 158Q278 165 290 165H525Q540 165 540 181L537 454Q537 469 519 469H112Q96 469 96 454Z" fill="url(#lining)" stroke="#ff6f2c" stroke-width="2"/>
+          <g class="papers">
+            <rect x="141" y="106" width="346" height="331" rx="7" fill="#f3efe9" transform="rotate(-6 310 270)" filter="url(#lift)"/>
+            <g transform="rotate(12 310 270)">
+              <rect x="153" y="70" width="343" height="338" rx="7" fill="url(#paper)" stroke="#eee9e1" filter="url(#lift)"/>
+              <text x="183" y="134" font-size="40" font-weight="700" letter-spacing="-2.6" fill="#21211e">Proposal</text>
+              <path d="M185 154H462" stroke="#deded9" stroke-width="1.5"/>
+              <path d="M185 178H316 M185 192H285 M185 206H306" stroke="#d7d6d1" stroke-width="5"/>
+              <path d="M383 125C409 108 433 65 410 91S372 171 415 119C432 99 425 118 418 129Q437 102 434 116C426 138 445 112 464 109M397 140Q435 123 466 125" stroke="#262724" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.1"/>
+              <path d="M154 204H494V305H154Z" fill="url(#shade)"/>
+            </g>
+          </g>
+          <use href="#pocket" fill="#bc3709" transform="translate(0 3)"/>
+          <use href="#pocket" fill="url(#orange)" stroke="url(#edge)" stroke-width="2"/>
+          <clipPath id="texture"><use href="#pocket"/></clipPath>
+          <g clip-path="url(#texture)"><rect x="75" y="200" width="490" height="280" opacity=".115" filter="url(#grain)"/></g>
+          <path d="M112 462H521" stroke="#ae2e07" stroke-opacity=".22" stroke-width="1.5"/>
+          <path d="M130 380H196V397H174V439H152V397H130ZM184 421H202V439H184Z" fill="#fff9ef"/>
+          <path d="M464 419H506M464 425H506M464 431H506M464 437H506" stroke="#b23108" stroke-opacity=".5" stroke-width="1.5"/>
+        </g>
+      </svg>
+    </div>
+  </main>
+  <footer>© Tavarel</footer>
+</body>
+</html>
